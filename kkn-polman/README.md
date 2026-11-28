@@ -1,6 +1,6 @@
 # Sistem Manajemen KKN Polman
 
-Sistem Manajemen Kuliah Kerja Nyata (KKN) untuk Politeknik Negeri Manado. Aplikasi ini berbasis **Laravel 12**, **PHP 8.2+**, **Blade**, **Tailwind CSS 4**, dan **Vite 7** untuk mengelola proses KKN mulai dari registrasi mahasiswa, pendaftaran, pengajuan proyek, pengelompokan, jadwal, logbook, hingga penilaian laporan akhir.
+Sistem Manajemen Kuliah Kerja Nyata (KKN) untuk Politeknik Negeri Bandung. Aplikasi ini berbasis **Laravel 12**, **PHP 8.2+**, **Blade**, **Tailwind CSS 4**, dan **Vite 7** untuk mengelola proses KKN mulai dari registrasi mahasiswa, pendaftaran, pengajuan proyek, pengelompokan, jadwal, logbook, hingga penilaian laporan akhir.
 
 Dokumentasi teknis detail tersedia di [README_SISTEM.md](README_SISTEM.md).
 
